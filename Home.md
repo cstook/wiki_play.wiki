@@ -16,4 +16,5 @@ sudo apt update
 # install motion
 ```sh
 sudo apt install motion
+```
 ``
