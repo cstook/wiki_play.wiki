@@ -5,6 +5,6 @@ Welcome to the wiki_play wiki!
 
 
 This is how to print hello world.
-```
+```julia
 print("Hello World")
 ```
