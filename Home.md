@@ -8,3 +8,12 @@ This is how to print hello world.
 ```julia
 print("Hello World")
 ```
+# update everything
+```sh
+sudo apt-get upgrade
+sudo apt update
+```
+# install motion
+```sh
+sudo apt install motion
+``
